@@ -1,6 +1,6 @@
 # Galora Textile — Website
 
-Modern minimal theme — fonts: Manrope + Instrument Serif (italic accents).
+Modern minimal theme — fonts: Jost (geometric sans, matches the logo) + Instrument Serif (italic accents).
 
 Plain HTML + CSS (a little JS for the slider, menu and filter). No build step —
 open `index.html` or upload the folder to any hosting.
