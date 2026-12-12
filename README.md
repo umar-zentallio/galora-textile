@@ -15,7 +15,7 @@ assets/logo/        SVG logos (dark + -white versions):
                       favicon.svg / favicon.png / apple-touch-icon.png (G mark)
                       old/ = previous logos (not used, can be deleted)
 assets/hero/        banner & collection images (landscape, at least 1600px wide is best)
-assets/products/    product photos (portrait 4:5 looks best)
+assets/products/    product photos (<name>-1/2/3.webp) + small/ card copies
 ```
 
 ## Replace the placeholder data
@@ -24,7 +24,7 @@ All current images, prices and contact details are **placeholders**.
 
 | What | Where / how |
 |------|-------------|
-| WhatsApp number | Find & replace `923000000000` in `index.html` (country code, no `+`, no leading 0) |
+| WhatsApp number | Find & replace `923230506060` in `index.html` (country code, no `+`, no leading 0) |
 | Phone / email / address | Footer → "Contact" in `index.html` |
 | Instagram / Facebook | Search `aria-label="Instagram"` / `"Facebook"` and replace `href="#"` |
 | Banner slides | `HERO SLIDER` section — change text, swap images in `assets/hero/` |
@@ -36,15 +36,18 @@ All current images, prices and contact details are **placeholders**.
 ### Product block
 Copy any `<article class="product">` in `index.html` and change:
 
-* `data-cat` → `silk` | `raw` | `sheer` | `dupatta` (filter button counts update automatically)
-* image, name, price, category text
+* `data-cat` → `silk` | `crinkle` | `sheer` | `poly` (filter button counts update automatically)
+* `data-images` → the full-size photos shown in the **Quick View** gallery, comma separated
+  (e.g. `assets/products/aura-silk-1.webp,assets/products/aura-silk-2.webp,assets/products/aura-silk-3.webp`)
+* card image → small copy in `assets/products/small/` (800px wide, keeps the page fast)
+* name, price (`Ask for rate` or e.g. `Rs 2,450<small>/m</small>`), category text, photo count
 * `product__badge` → optional ("Best Seller", or add `product__badge--new` for a black "New")
-* shade dots → `<i style="--c:#7A1F2B"></i>` per colour, `<em>+18</em>` = extra shades
 * the WhatsApp link text (product name)
 * `.product__more` → description + specs shown in the **Quick View** popup
-  (opens when someone taps the product image or name)
+  (opens when someone taps the product image or name; thumbnails switch the photo,
+  arrow keys and swipe work too)
 
-Product photos look best in portrait (4:5), e.g. 800 × 1000.
+Photo names: `<fabric-name>-1.webp`, `-2.webp`, `-3.webp` in `assets/products/`.
 To add a new category, add a button in `.filters` with the same `data-cat`.
 
 ## Run locally

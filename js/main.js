@@ -88,19 +88,41 @@ document.addEventListener("DOMContentLoaded", function () {
     el.addEventListener("click", function () { filterProducts(el.dataset.filter); });
   });
 
-  /* ---------- Quick View popup ---------- */
+  /* ---------- Quick View popup (with photo gallery from data-images) ---------- */
   var qv = document.querySelector(".qv");
+  var qvImg = qv.querySelector(".qv__img img");
+  var qvThumbs = qv.querySelector(".qv__thumbs");
+  var gallery = [], galleryAt = 0;
+
+  function showPhoto(n) {
+    if (!gallery.length) return;
+    galleryAt = (n + gallery.length) % gallery.length;
+    qvImg.src = gallery[galleryAt];
+    qvThumbs.querySelectorAll("button").forEach(function (b, i) {
+      b.classList.toggle("is-active", i === galleryAt);
+      b.setAttribute("aria-pressed", i === galleryAt);
+    });
+  }
+
   function openQuickView(product) {
     var img = product.querySelector(".product__img img");
-    qv.querySelector(".qv__img img").src = img.src;
-    qv.querySelector(".qv__img img").alt = img.alt;
-    qv.querySelector(".qv__name").textContent = product.querySelector("h3").textContent;
+    var name = product.querySelector("h3").textContent;
+    gallery = product.dataset.images ? product.dataset.images.split(",") : [img.src];
+    qvImg.alt = img.alt;
+    qvThumbs.innerHTML = gallery.length < 2 ? "" : gallery.map(function (src, i) {
+      return '<button type="button" aria-label="' + name + ' photo ' + (i + 1) + '"><img src="' + src + '" alt=""></button>';
+    }).join("");
+    qvThumbs.querySelectorAll("button").forEach(function (b, i) {
+      b.addEventListener("click", function () { showPhoto(i); });
+    });
+    showPhoto(0);
+    qv.querySelector(".qv__name").textContent = name;
     qv.querySelector(".qv__cat").textContent = product.querySelector(".product__cat").textContent;
     qv.querySelector(".qv__price").innerHTML = product.querySelector(".product__price").innerHTML;
-    qv.querySelector(".qv__shades").innerHTML = product.querySelector(".shades").outerHTML;
     qv.querySelector(".qv__more").innerHTML = product.querySelector(".product__more").innerHTML;
     qv.querySelector(".qv__wa").href = product.querySelector(".product__wa").href;
     qv.showModal();
+    qv.querySelector(".qv__box").focus();   // start focus on the box, not the first thumbnail
     document.body.classList.add("qv-open");
   }
   products.forEach(function (p) {
@@ -118,6 +140,19 @@ document.addEventListener("DOMContentLoaded", function () {
     if (e.target === qv || e.target.closest(".qv__close")) qv.close();   // backdrop or X
   });
   qv.addEventListener("close", function () { document.body.classList.remove("qv-open"); });
+  // arrow keys and swipe change the photo
+  qv.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") showPhoto(galleryAt + 1);
+    if (e.key === "ArrowLeft") showPhoto(galleryAt - 1);
+  });
+  var qvStartX = null, qvFrame = qv.querySelector(".qv__img");
+  qvFrame.addEventListener("touchstart", function (e) { qvStartX = e.touches[0].clientX; }, { passive: true });
+  qvFrame.addEventListener("touchend", function (e) {
+    if (qvStartX === null) return;
+    var dx = e.changedTouches[0].clientX - qvStartX;
+    if (Math.abs(dx) > 40) showPhoto(galleryAt + (dx < 0 ? 1 : -1));
+    qvStartX = null;
+  }, { passive: true });
 
   /* ---------- Scroll reveal ---------- */
   var revealer = new IntersectionObserver(function (entries) {
