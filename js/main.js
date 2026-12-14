@@ -108,14 +108,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // once the big photo has loaded, fetch the next one so "next" opens instantly
   qvImg.addEventListener("load", function () {
+    qvFrame.classList.remove("is-loading");
     if (gallery.length > 1) new Image().src = gallery[(galleryAt + 1) % gallery.length];
   });
+  qvImg.addEventListener("error", function () { qvFrame.classList.remove("is-loading"); });
 
   function showPhoto(n) {
     if (!gallery.length) return;
     galleryAt = (n + gallery.length) % gallery.length;
     resetZoom();
-    qvImg.src = gallery[galleryAt];
+    if (qvImg.getAttribute("src") !== gallery[galleryAt]) {   // show the loader until the new photo arrives
+      qvFrame.classList.add("is-loading");
+      qvImg.src = gallery[galleryAt];
+    }
     qvThumbs.querySelectorAll("button").forEach(function (b, i) {
       b.classList.toggle("is-active", i === galleryAt);
       b.setAttribute("aria-pressed", i === galleryAt);
