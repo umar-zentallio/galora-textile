@@ -8,7 +8,7 @@ open `index.html` or upload the folder to any hosting.
 ```
 index.html          the whole page (all content is hardcoded here)
 css/style.css       all styling — colours & fonts at the top under :root
-js/main.js          hero slider, mobile menu, product filter, countdown
+js/main.js          hero slider, mobile menu, product filter, quick view
 assets/logo/        SVG logos (dark + -white versions):
                       galora-logo.svg (GALORA wordmark + TEXTILE, used in header/footer)
                       galora-wordmark.svg, galora-logo-square.svg, galora-mark.svg (G only)
@@ -29,8 +29,7 @@ All current images, prices and contact details are **placeholders**.
 | Instagram / Facebook | Search `aria-label="Instagram"` / `"Facebook"` and replace `href="#"` |
 | Banner slides | `HERO SLIDER` section — change text, swap images in `assets/hero/` |
 | Products | `PRODUCTS` section — copy one `<article class="product">` block per fabric |
-| Coming Soon + countdown | `UPCOMING COLLECTION` section — launch date in `data-date="2027-01-15"` |
-| Stats (26 fabrics, 4 collections, 11 silks) | `BRAND INTRO` section — numbers with `data-count` are counted from the product cards automatically |
+| Stats (4 collections, 11 silks) | `BRAND INTRO` section — numbers with `data-count` are counted from the product cards automatically |
 | Heading sizes | `--h-hero`, `--h-section`, `--h-big` at the top of `css/style.css` (and in the media queries) |
 
 ### Product block
@@ -42,13 +41,22 @@ Copy any `<article class="product">` in `index.html` and change:
 * card image → small copy in `assets/products/small/` (800px wide, keeps the page fast)
 * name, price (`Ask for rate` or e.g. `Rs 2,450<small>/m</small>`), category text, photo count
 * `product__badge` → optional ("Best Seller", or add `product__badge--new` for a black "New")
-* the WhatsApp link text (product name)
 * `.product__more` → description + specs shown in the **Quick View** popup
   (opens when someone taps the product image or name; thumbnails switch the photo,
   arrow keys and swipe work too)
 
 Photo names: `<fabric-name>-1.webp`, `-2.webp`, `-3.webp` in `assets/products/`.
 To add a new category, add a button in `.filters` with the same `data-cat`.
+
+### WhatsApp link previews — run after adding or changing a product
+```bash
+python3 tools/product_pages.py
+```
+For every product this makes a preview photo (`assets/og/<name>.jpg`) and a small page
+(`p/<name>.html`), and sets the product's WhatsApp button to send its name + link
+`https://www.galoratextile.com/p/<name>`. WhatsApp shows that link as a card with the
+fabric photo, name and description; opening it shows the product on the site.
+`<name>` comes from the first photo (`aura-silk-1.webp` → `aura-silk`). Needs Pillow.
 
 ## Run locally
 ```bash

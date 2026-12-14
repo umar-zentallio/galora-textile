@@ -194,7 +194,7 @@ body.menu-open .drawer{ opacity:1; visibility:visible; transform:none; }
 .statement{ font-size:var(--h-big); line-height:1.2; margin:0; }
 .statement em{ color:var(--muted); }
 .intro__side p{ font-size:.95rem; }
-.stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:22px; }
+.stats{ display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-top:22px; }
 .stats div{ background:var(--soft); border-radius:var(--r-sm); padding:14px 12px; }
 .stats b{ display:block; font-size:1.5rem; font-weight:500; letter-spacing:-.01em; color:var(--ink); line-height:1.15; }
 .stats span{ font-size:.74rem; color:var(--muted); }
@@ -321,18 +321,6 @@ body.menu-open .drawer{ opacity:1; visibility:visible; transform:none; }
 .qv__note{ margin:12px 0 0; font-size:.75rem; color:var(--muted); text-align:center; }
 body.qv-open{ overflow:hidden; }
 
-/* ---------- 12. Upcoming drop ---------- */
-.drop{ display:grid; background:var(--ink); color:rgba(255,255,255,.68); border-radius:var(--r-lg); overflow:hidden; }
-.drop__text{ padding:32px 22px; }
-.drop h2{ color:#fff; font-size:var(--h-section); }
-.drop p{ max-width:400px; font-size:.95rem; }
-.countdown{ display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:22px 0 26px; max-width:360px; }
-.countdown div{ text-align:center; padding:12px 4px; border-radius:var(--r-sm); background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); }
-.countdown b{ display:block; color:#fff; font-size:1.5rem; font-weight:400; letter-spacing:0; line-height:1.15; font-variant-numeric:tabular-nums; }
-.countdown span{ font-size:.6rem; text-transform:uppercase; letter-spacing:var(--track-wide); }
-.drop__img{ aspect-ratio:4/3; overflow:hidden; }
-.drop__img img{ width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease); }
-.drop:hover .drop__img img{ transform:scale(1.04); }
 
 /* ---------- 13. Footer ---------- */
 .footer{ background:var(--ink); color:rgba(255,255,255,.6); padding:48px 0 0; margin-top:8px; font-size:.88rem; overflow:hidden; }
@@ -390,14 +378,13 @@ body.qv-open{ overflow:hidden; }
   .qv__img{ aspect-ratio:auto; flex:1; min-height:340px; }
   .qv__thumbs{ padding:12px; background:#fff; }
   .qv__body{ padding:36px 32px; overflow-y:auto; max-height:92vh; }
-  .drop__text{ padding:48px 44px; }
   .footer__grid{ grid-template-columns:1.5fr 1fr 1fr 1.3fr; }
   .footer__grid > div:first-child{ grid-column:auto; }
   .footer__bar{ flex-direction:row; justify-content:space-between; }
 }
 
 @media (min-width:900px){
-  :root{ --h-hero:3.6rem; --h-section:2.5rem; --h-big:2.35rem; }
+  :root{ --h-hero:3.6rem; --h-section:2.5rem; --h-big:1.9rem; }
   .header{ top:14px; }
   .header__bar{ height:62px; padding:0 8px 0 20px; }
   .menu-btn{ display:none; }
@@ -426,8 +413,10 @@ body.qv-open{ overflow:hidden; }
   .head .chip{ margin-bottom:12px; }
   .filters{ margin:0; padding:0; flex-wrap:wrap; justify-content:flex-end; }
 
-  .intro{ grid-template-columns:1.25fr 1fr; gap:72px; align-items:end; margin-bottom:52px; }
-  .feature{ flex-direction:row; align-items:center; padding:18px 20px; gap:14px; }
+  .intro{ grid-template-columns:1.25fr 1fr; gap:56px; align-items:end; margin-bottom:36px; }
+  .intro__side p{ font-size:.9rem; }
+  .stats{ margin-top:16px; }
+  .feature{ flex-direction:row; align-items:center; padding:14px 18px; gap:14px; }
 
   .bento{ grid-template-rows:270px 270px; gap:14px; }
   .tile--big{ grid-column:span 2; }
@@ -447,10 +436,6 @@ body.qv-open{ overflow:hidden; }
   .product__wa{ bottom:auto; top:8px; right:8px; opacity:0; transform:scale(.85); transition:opacity .35s var(--ease), transform .35s var(--ease), background .3s, color .3s; }
   .product:hover .product__wa,.product__wa:focus-visible{ opacity:1; transform:none; }
   .product__info h3{ font-size:1rem; }
-
-  .drop{ grid-template-columns:1fr 1fr; }
-  .drop__text{ padding:64px 60px; align-self:center; }
-  .drop__img{ aspect-ratio:auto; min-height:480px; }
 
   .footer{ margin:10px; border-radius:var(--r-lg); padding-top:68px; }
   .footer__cta{ flex-direction:row; justify-content:space-between; align-items:flex-end; }
@@ -473,7 +458,7 @@ body.qv-open{ overflow:hidden; }
 }
 
 @media (min-width:1200px){
-  :root{ --h-hero:4rem; --h-section:2.75rem; --h-big:2.6rem; }
+  :root{ --h-hero:4rem; --h-section:2.75rem; --h-big:2.1rem; }
 }
 
 /* touch devices: no hover, so keep the WhatsApp button visible */

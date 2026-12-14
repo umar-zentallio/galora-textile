@@ -1,7 +1,7 @@
 /* ==========================================================================
    Galora Textile — small helpers
    header · mobile menu · hero slider · product filter · quick view
-   scroll reveal · active menu link · countdown
+   scroll reveal · active menu link
    ========================================================================== */
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -219,6 +219,17 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   qv.addEventListener("close", resetZoom);
 
+  // open a product from a shared link, e.g. galoratextile.com/#aura-silk
+  // (the WhatsApp preview pages in /p/ send visitors here; name = first photo without "-1.webp")
+  var shared = decodeURIComponent(location.hash.slice(1));
+  if (shared) products.forEach(function (p) {
+    var first = (p.dataset.images || "").split(",")[0];
+    if (first.replace(/^.*\//, "").replace(/-1\.webp$/, "") === shared) {
+      document.getElementById("products").scrollIntoView();
+      openQuickView(p);
+    }
+  });
+
   /* ---------- Scroll reveal ---------- */
   var revealer = new IntersectionObserver(function (entries) {
     entries.forEach(function (en) {
@@ -236,23 +247,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }, { rootMargin: "-45% 0px -50% 0px" });
   document.querySelectorAll("section[id], footer[id]").forEach(function (s) { spy.observe(s); });
-
-  /* ---------- Countdown (date is in data-date on .countdown) ---------- */
-  var cd = document.querySelector(".countdown");
-  if (cd) {
-    var target = new Date(cd.dataset.date + "T00:00:00").getTime();
-    var pad = function (n) { return String(n).padStart(2, "0"); };
-    var set = function (u, v) { cd.querySelector('[data-unit="' + u + '"]').textContent = pad(v); };
-    var tick = function () {
-      var left = Math.max(0, target - Date.now()) / 1000;
-      set("d", Math.floor(left / 86400));
-      set("h", Math.floor(left % 86400 / 3600));
-      set("m", Math.floor(left % 3600 / 60));
-      set("s", Math.floor(left % 60));
-    };
-    tick();
-    setInterval(tick, 1000);
-  }
 
   /* ---------- Footer year ---------- */
   document.querySelectorAll(".js-year").forEach(function (el) { el.textContent = new Date().getFullYear(); });

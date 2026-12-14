@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Galora Textile — Silk, Chiffon, Crinkle &amp; Poly Fabrics</title>
-<meta name="description" content="Galora Textile — 26 fabrics in four collections: silk, crinkle &amp; grip, chiffon &amp; net and poly &amp; viscose. Wholesale and retail, rates and shades on WhatsApp.">
+<meta name="description" content="Galora Textile — fabrics in four collections: silk, crinkle &amp; grip, chiffon &amp; net and poly &amp; viscose. Wholesale and retail, rates and shades on WhatsApp.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
 <link rel="icon" type="image/png" href="assets/logo/favicon.png">
@@ -102,7 +102,7 @@
       <div class="slide__content">
         <span class="chip chip--glass">Wholesale &amp; Retail</span>
         <h1>Bulk fabric for<br><em>brands &amp; retail.</em></h1>
-        <p>All <span data-count="all">26</span> fabrics are available wholesale and retail. Message us on WhatsApp for rates and shades.</p>
+        <p>All our fabrics are available wholesale and retail. Message us on WhatsApp for rates and shades.</p>
         <div class="btns">
           <a class="btn btn--white" href="https://wa.me/923230506060" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Chat on WhatsApp</a>
         </div>
@@ -152,45 +152,6 @@
   </div>
 </div>
 
-<!-- ============================ BRAND INTRO ============================= -->
-<section class="section" id="about">
-  <div class="wrap">
-    <div class="intro reveal">
-      <div>
-        <span class="chip">About Galora</span>
-        <h2 class="statement">Four collections, <em><span data-count="all">26</span> fabrics</em> — one message away.</h2>
-      </div>
-      <div class="intro__side">
-        <p>Galora Textile supplies silk, crinkle &amp; grip, chiffon &amp; net and poly &amp; viscose fabrics — from Korean, Aura and raw silk to georgette chiffon, cotton net, poly lawn and viscose inner. Every fabric is available wholesale and retail, with rates and shades shared on WhatsApp.</p>
-        <div class="stats">
-          <div><b data-count="all">26</b><span>Fabrics</span></div>
-          <div><b data-count="collections">4</b><span>Collections</span></div>
-          <div><b data-count="silk">11</b><span>Silk qualities</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="features reveal">
-      <div class="feature">
-        <span class="feature__ico"><svg><use href="#i-gem"/></svg></span>
-        <div><h4>Four Collections</h4><p>Silk, crinkle, chiffon &amp; poly</p></div>
-      </div>
-      <div class="feature">
-        <span class="feature__ico"><svg><use href="#i-swatch"/></svg></span>
-        <div><h4>Shades on Request</h4><p>Ask on WhatsApp</p></div>
-      </div>
-      <div class="feature">
-        <span class="feature__ico"><svg><use href="#i-box"/></svg></span>
-        <div><h4>Wholesale &amp; Retail</h4><p>On all <span data-count="all">26</span> fabrics</p></div>
-      </div>
-      <div class="feature">
-        <span class="feature__ico"><svg><use href="#i-wa"/></svg></span>
-        <div><h4>Rates on WhatsApp</h4><p>Ask for rate on any fabric</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============================ COLLECTIONS ============================= -->
 <section class="section section--soft" id="collections">
   <div class="wrap">
@@ -235,14 +196,13 @@
     img src     → small card photo in assets/products/small/ (800px wide)
     badge       → optional: <span class="product__badge">Best Seller</span>
     name, category, price ("Ask for rate" or e.g. Rs 2,450<small>/m</small>),
-    the product name inside the WhatsApp link,
     and the description / specs inside .product__more (shown in Quick View)
+  Then run:  python3 tools/product_pages.py   (sets the WhatsApp link + its photo preview)
 -->
 <section class="section" id="products">
   <div class="wrap">
     <div class="head reveal">
       <div>
-        <span class="chip">Our Fabrics</span>
         <h2>Featured <em>fabrics</em></h2>
       </div>
       <div class="filters" role="group" aria-label="Filter products">
@@ -260,7 +220,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Aura Silk">
           <img src="assets/products/small/aura-silk-1.webp" alt="Aura Silk" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Aura%20Silk." target="_blank" rel="noopener" aria-label="Enquire about Aura Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Aura%20Silk.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Faura-silk" target="_blank" rel="noopener" aria-label="Ask about Aura Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Aura Silk</h3><p class="product__price">Ask for rate</p></div>
@@ -271,6 +231,7 @@
           <p>Soft, glowing silk with a smooth hand-feel and an easy, fluid drape.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -281,7 +242,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Korean Silk">
           <img src="assets/products/small/korean-silk-1.webp" alt="Korean Silk" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Korean%20Silk." target="_blank" rel="noopener" aria-label="Enquire about Korean Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Korean%20Silk.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fkorean-silk" target="_blank" rel="noopener" aria-label="Ask about Korean Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Korean Silk</h3><p class="product__price">Ask for rate</p></div>
@@ -292,6 +253,7 @@
           <p>Full-bodied silk with a rich sheen that gives garments weight and structure.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -302,7 +264,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Auk Silk">
           <img src="assets/products/small/auk-silk-1.webp" alt="Auk Silk" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Auk%20Silk." target="_blank" rel="noopener" aria-label="Enquire about Auk Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Auk%20Silk.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fauk-silk" target="_blank" rel="noopener" aria-label="Ask about Auk Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Auk Silk</h3><p class="product__price">Ask for rate</p></div>
@@ -313,6 +275,7 @@
           <p>Smooth, light silk that sits comfortably and drapes cleanly.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -323,7 +286,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Karandi Silk Bright">
           <img src="assets/products/small/karandi-silk-bright-1.webp" alt="Karandi Silk Bright" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Karandi%20Silk%20Bright." target="_blank" rel="noopener" aria-label="Enquire about Karandi Silk Bright on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Karandi%20Silk%20Bright.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fkarandi-silk-bright" target="_blank" rel="noopener" aria-label="Ask about Karandi Silk Bright on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Karandi Silk Bright</h3><p class="product__price">Ask for rate</p></div>
@@ -334,6 +297,7 @@
           <p>Karandi-weave silk with a bright finish and a gentle textured surface.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -344,7 +308,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Medium Silk">
           <img src="assets/products/small/medium-silk-1.webp" alt="Medium Silk" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Medium%20Silk." target="_blank" rel="noopener" aria-label="Enquire about Medium Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Medium%20Silk.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fmedium-silk" target="_blank" rel="noopener" aria-label="Ask about Medium Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Medium Silk</h3><p class="product__price">Ask for rate</p></div>
@@ -355,6 +319,7 @@
           <p>Mid-weight silk that balances body and drape for everyday formals.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -365,7 +330,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Pure Shisha Silk">
           <img src="assets/products/small/pure-shisha-silk-1.webp" alt="Pure Shisha Silk" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Pure%20Shisha%20Silk." target="_blank" rel="noopener" aria-label="Enquire about Pure Shisha Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Pure%20Shisha%20Silk.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpure-shisha-silk" target="_blank" rel="noopener" aria-label="Ask about Pure Shisha Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Pure Shisha Silk</h3><p class="product__price">Ask for rate</p></div>
@@ -376,6 +341,7 @@
           <p>Pure silk with a glass-like shine that catches the light beautifully.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -386,7 +352,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Super Charmeuse Silk">
           <img src="assets/products/small/super-charmeuse-silk-1.webp" alt="Super Charmeuse Silk" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Super%20Charmeuse%20Silk." target="_blank" rel="noopener" aria-label="Enquire about Super Charmeuse Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Super%20Charmeuse%20Silk.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fsuper-charmeuse-silk" target="_blank" rel="noopener" aria-label="Ask about Super Charmeuse Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Super Charmeuse Silk</h3><p class="product__price">Ask for rate</p></div>
@@ -397,6 +363,7 @@
           <p>Liquid-smooth charmeuse with a glossy face and a soft, flowing fall.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -407,7 +374,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Thai Silk Bright">
           <img src="assets/products/small/thai-silk-bright-1.webp" alt="Thai Silk Bright" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Thai%20Silk%20Bright." target="_blank" rel="noopener" aria-label="Enquire about Thai Silk Bright on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Thai%20Silk%20Bright.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fthai-silk-bright" target="_blank" rel="noopener" aria-label="Ask about Thai Silk Bright on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Thai Silk Bright</h3><p class="product__price">Ask for rate</p></div>
@@ -418,6 +385,7 @@
           <p>Crisp Thai silk with a bright, lustrous finish.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -428,7 +396,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Tussar Silk">
           <img src="assets/products/small/tussar-silk-1.webp" alt="Tussar Silk" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Tussar%20Silk." target="_blank" rel="noopener" aria-label="Enquire about Tussar Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Tussar%20Silk.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Ftussar-silk" target="_blank" rel="noopener" aria-label="Ask about Tussar Silk on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Tussar Silk</h3><p class="product__price">Ask for rate</p></div>
@@ -439,6 +407,7 @@
           <p>Natural-textured tussar silk with a soft, earthy lustre.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -449,7 +418,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Raw Silk Bright">
           <img src="assets/products/small/raw-silk-bright-1.webp" alt="Raw Silk Bright" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Raw%20Silk%20Bright." target="_blank" rel="noopener" aria-label="Enquire about Raw Silk Bright on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Raw%20Silk%20Bright.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fraw-silk-bright" target="_blank" rel="noopener" aria-label="Ask about Raw Silk Bright on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Raw Silk Bright</h3><p class="product__price">Ask for rate</p></div>
@@ -460,6 +429,7 @@
           <p>Raw silk with a natural slub texture and a bright finish.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -470,7 +440,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Raw Silk Matt">
           <img src="assets/products/small/raw-silk-matt-1.webp" alt="Raw Silk Matt" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Raw%20Silk%20Matt." target="_blank" rel="noopener" aria-label="Enquire about Raw Silk Matt on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Raw%20Silk%20Matt.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fraw-silk-matt" target="_blank" rel="noopener" aria-label="Ask about Raw Silk Matt on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Raw Silk Matt</h3><p class="product__price">Ask for rate</p></div>
@@ -481,6 +451,7 @@
           <p>Raw silk with a natural slub texture and a soft matt finish.</p>
           <dl>
             <div><dt>Collection</dt><dd>Silk</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -491,7 +462,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Linen Crinkle">
           <img src="assets/products/small/linen-crinkle-1.webp" alt="Linen Crinkle" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Linen%20Crinkle." target="_blank" rel="noopener" aria-label="Enquire about Linen Crinkle on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Linen%20Crinkle.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Flinen-crinkle" target="_blank" rel="noopener" aria-label="Ask about Linen Crinkle on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Linen Crinkle</h3><p class="product__price">Ask for rate</p></div>
@@ -502,6 +473,7 @@
           <p>Linen-look fabric with an all-over crinkle texture.</p>
           <dl>
             <div><dt>Collection</dt><dd>Crinkle &amp; Grip</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -512,7 +484,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Pure LD Crinkle">
           <img src="assets/products/small/pure-ld-crinkle-1.webp" alt="Pure LD Crinkle" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Pure%20LD%20Crinkle." target="_blank" rel="noopener" aria-label="Enquire about Pure LD Crinkle on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Pure%20LD%20Crinkle.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpure-ld-crinkle" target="_blank" rel="noopener" aria-label="Ask about Pure LD Crinkle on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Pure LD Crinkle</h3><p class="product__price">Ask for rate</p></div>
@@ -523,6 +495,7 @@
           <p>Light, airy crinkle fabric with a soft, textured surface.</p>
           <dl>
             <div><dt>Collection</dt><dd>Crinkle &amp; Grip</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -533,7 +506,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Pure LD Grip">
           <img src="assets/products/small/pure-ld-grip-1.webp" alt="Pure LD Grip" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Pure%20LD%20Grip." target="_blank" rel="noopener" aria-label="Enquire about Pure LD Grip on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Pure%20LD%20Grip.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpure-ld-grip" target="_blank" rel="noopener" aria-label="Ask about Pure LD Grip on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Pure LD Grip</h3><p class="product__price">Ask for rate</p></div>
@@ -544,6 +517,7 @@
           <p>Smooth grip fabric with a clean, fluid drape.</p>
           <dl>
             <div><dt>Collection</dt><dd>Crinkle &amp; Grip</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -554,7 +528,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Russian Grip">
           <img src="assets/products/small/russian-grip-1.webp" alt="Russian Grip" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Russian%20Grip." target="_blank" rel="noopener" aria-label="Enquire about Russian Grip on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Russian%20Grip.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Frussian-grip" target="_blank" rel="noopener" aria-label="Ask about Russian Grip on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Russian Grip</h3><p class="product__price">Ask for rate</p></div>
@@ -565,6 +539,7 @@
           <p>Soft grip fabric with a heavier, graceful fall.</p>
           <dl>
             <div><dt>Collection</dt><dd>Crinkle &amp; Grip</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -575,7 +550,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Pure Crepe">
           <img src="assets/products/small/pure-crepe-1.webp" alt="Pure Crepe" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Pure%20Crepe." target="_blank" rel="noopener" aria-label="Enquire about Pure Crepe on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Pure%20Crepe.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpure-crepe" target="_blank" rel="noopener" aria-label="Ask about Pure Crepe on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Pure Crepe</h3><p class="product__price">Ask for rate</p></div>
@@ -586,6 +561,7 @@
           <p>Fine crepe with a subtle grain and a soft, matt drape.</p>
           <dl>
             <div><dt>Collection</dt><dd>Crinkle &amp; Grip</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -596,7 +572,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Bamberg Crinkle Chiffon">
           <img src="assets/products/small/bamberg-crinkle-chiffon-1.webp" alt="Bamberg Crinkle Chiffon" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Bamberg%20Crinkle%20Chiffon." target="_blank" rel="noopener" aria-label="Enquire about Bamberg Crinkle Chiffon on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Bamberg%20Crinkle%20Chiffon.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fbamberg-crinkle-chiffon" target="_blank" rel="noopener" aria-label="Ask about Bamberg Crinkle Chiffon on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Bamberg Crinkle Chiffon</h3><p class="product__price">Ask for rate</p></div>
@@ -607,6 +583,7 @@
           <p>Sheer chiffon with a fine crinkle texture and a light, airy feel.</p>
           <dl>
             <div><dt>Collection</dt><dd>Chiffon &amp; Net</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -617,7 +594,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Malai Georgette Chiffon">
           <img src="assets/products/small/malai-georgette-chiffon-1.webp" alt="Malai Georgette Chiffon" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Malai%20Georgette%20Chiffon." target="_blank" rel="noopener" aria-label="Enquire about Malai Georgette Chiffon on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Malai%20Georgette%20Chiffon.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fmalai-georgette-chiffon" target="_blank" rel="noopener" aria-label="Ask about Malai Georgette Chiffon on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Malai Georgette Chiffon</h3><p class="product__price">Ask for rate</p></div>
@@ -628,6 +605,7 @@
           <p>Silky-soft georgette chiffon with a smooth, creamy hand-feel.</p>
           <dl>
             <div><dt>Collection</dt><dd>Chiffon &amp; Net</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -638,7 +616,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Smoky Georgette Chiffon">
           <img src="assets/products/small/smoky-georgette-chiffon-1.webp" alt="Smoky Georgette Chiffon" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Smoky%20Georgette%20Chiffon." target="_blank" rel="noopener" aria-label="Enquire about Smoky Georgette Chiffon on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Smoky%20Georgette%20Chiffon.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fsmoky-georgette-chiffon" target="_blank" rel="noopener" aria-label="Ask about Smoky Georgette Chiffon on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Smoky Georgette Chiffon</h3><p class="product__price">Ask for rate</p></div>
@@ -649,6 +627,7 @@
           <p>Sheer georgette chiffon with a soft, smoky transparency.</p>
           <dl>
             <div><dt>Collection</dt><dd>Chiffon &amp; Net</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -659,7 +638,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Cotton Net">
           <img src="assets/products/small/cotton-net-1.webp" alt="Cotton Net" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Cotton%20Net." target="_blank" rel="noopener" aria-label="Enquire about Cotton Net on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Cotton%20Net.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fcotton-net" target="_blank" rel="noopener" aria-label="Ask about Cotton Net on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Cotton Net</h3><p class="product__price">Ask for rate</p></div>
@@ -670,6 +649,7 @@
           <p>Breathable cotton net, ideal for dupattas and layering.</p>
           <dl>
             <div><dt>Collection</dt><dd>Chiffon &amp; Net</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -680,7 +660,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Poly Raju Net">
           <img src="assets/products/small/poly-raju-net-1.webp" alt="Poly Raju Net" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Poly%20Raju%20Net." target="_blank" rel="noopener" aria-label="Enquire about Poly Raju Net on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Poly%20Raju%20Net.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpoly-raju-net" target="_blank" rel="noopener" aria-label="Ask about Poly Raju Net on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Poly Raju Net</h3><p class="product__price">Ask for rate</p></div>
@@ -691,6 +671,7 @@
           <p>Light poly net for dupattas, sleeves and overlays.</p>
           <dl>
             <div><dt>Collection</dt><dd>Chiffon &amp; Net</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -701,7 +682,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Poly Satin">
           <img src="assets/products/small/poly-satin-1.webp" alt="Poly Satin" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Poly%20Satin." target="_blank" rel="noopener" aria-label="Enquire about Poly Satin on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Poly%20Satin.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpoly-satin" target="_blank" rel="noopener" aria-label="Ask about Poly Satin on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Poly Satin</h3><p class="product__price">Ask for rate</p></div>
@@ -712,6 +693,7 @@
           <p>Glossy satin with a smooth face and an easy-care finish.</p>
           <dl>
             <div><dt>Collection</dt><dd>Poly &amp; Viscose</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -722,7 +704,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Poly Lawn">
           <img src="assets/products/small/poly-lawn-1.webp" alt="Poly Lawn" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Poly%20Lawn." target="_blank" rel="noopener" aria-label="Enquire about Poly Lawn on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Poly%20Lawn.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpoly-lawn" target="_blank" rel="noopener" aria-label="Ask about Poly Lawn on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Poly Lawn</h3><p class="product__price">Ask for rate</p></div>
@@ -733,6 +715,7 @@
           <p>Light, easy-care lawn for everyday wear.</p>
           <dl>
             <div><dt>Collection</dt><dd>Poly &amp; Viscose</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -743,7 +726,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Poly Khaddar">
           <img src="assets/products/small/poly-khaddar-1.webp" alt="Poly Khaddar" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Poly%20Khaddar." target="_blank" rel="noopener" aria-label="Enquire about Poly Khaddar on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Poly%20Khaddar.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpoly-khaddar" target="_blank" rel="noopener" aria-label="Ask about Poly Khaddar on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Poly Khaddar</h3><p class="product__price">Ask for rate</p></div>
@@ -754,6 +737,7 @@
           <p>Khaddar-textured fabric with a warmer, heavier body.</p>
           <dl>
             <div><dt>Collection</dt><dd>Poly &amp; Viscose</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -764,7 +748,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Poly Munar">
           <img src="assets/products/small/poly-munar-1.webp" alt="Poly Munar" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Poly%20Munar." target="_blank" rel="noopener" aria-label="Enquire about Poly Munar on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Poly%20Munar.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fpoly-munar" target="_blank" rel="noopener" aria-label="Ask about Poly Munar on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Poly Munar</h3><p class="product__price">Ask for rate</p></div>
@@ -775,6 +759,7 @@
           <p>Soft, easy-care poly fabric for everyday wear.</p>
           <dl>
             <div><dt>Collection</dt><dd>Poly &amp; Viscose</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -785,7 +770,7 @@
         <div class="product__img" role="button" tabindex="0" aria-label="Quick view Viscose Inner">
           <img src="assets/products/small/viscose-inner-1.webp" alt="Viscose Inner" width="800" height="533" loading="lazy">
           <span class="product__view">Quick View</span>
-          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20I%27m%20interested%20in%20Viscose%20Inner." target="_blank" rel="noopener" aria-label="Enquire about Viscose Inner on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+          <a class="product__wa" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile%21%20I%27m%20interested%20in%20Viscose%20Inner.%0Ahttps%3A%2F%2Fwww.galoratextile.com%2Fp%2Fviscose-inner" target="_blank" rel="noopener" aria-label="Ask about Viscose Inner on WhatsApp"><svg><use href="#i-wa"/></svg></a>
         </div>
         <div class="product__info">
           <div class="product__row"><h3>Viscose Inner</h3><p class="product__price">Ask for rate</p></div>
@@ -796,6 +781,7 @@
           <p>Soft, breathable viscose for linings and inners.</p>
           <dl>
             <div><dt>Collection</dt><dd>Poly &amp; Viscose</dd></div>
+            <div><dt>Width</dt><dd>40–44 inches</dd></div>
             <div><dt>Supply</dt><dd>Wholesale &amp; retail</dd></div>
             <div><dt>Shades</dt><dd>Ask on WhatsApp</dd></div>
           </dl>
@@ -810,32 +796,43 @@
   </div>
 </section>
 
-<!-- ========================= UPCOMING COLLECTION ======================== -->
-<!-- Change the launch date in data-date (YYYY-MM-DD) -->
-<section class="section section--tight">
+<!-- ============================ BRAND INTRO ============================= -->
+<section class="section section--tight" id="about">
   <div class="wrap">
-    <div class="drop reveal">
-      <div class="drop__text">
-        <span class="chip chip--dark">Coming Soon · Drop 01</span>
-        <h2>The winter<br><em>silk edit.</em></h2>
-        <p>Rich jewel tones, heavier silks and new textures for the colder months. Be the first to see it.</p>
-
-        <div class="countdown" data-date="2027-01-15">
-          <div><b data-unit="d">00</b><span>Days</span></div>
-          <div><b data-unit="h">00</b><span>Hours</span></div>
-          <div><b data-unit="m">00</b><span>Mins</span></div>
-          <div><b data-unit="s">00</b><span>Secs</span></div>
-        </div>
-
-        <a class="btn btn--white" href="https://wa.me/923230506060?text=Hi%20Galora%20Textile!%20Please%20notify%20me%20when%20the%20Winter%20Silk%20Edit%20is%20available." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Notify Me</a>
+    <div class="intro reveal">
+      <div>
+        <span class="chip">About Galora</span>
+        <h2 class="statement">Fabrics for <em>every occasion.</em></h2>
       </div>
-      <div class="drop__img">
-        <img src="assets/hero/hero-2.webp" alt="Upcoming winter silk collection" width="1080" height="1080" loading="lazy">
+      <div class="intro__side">
+        <p>Silk, crinkle &amp; grip, chiffon &amp; net and poly &amp; viscose — every fabric available wholesale and retail, with rates and shades on WhatsApp.</p>
+        <div class="stats">
+          <div><b data-count="collections">4</b><span>Collections</span></div>
+          <div><b data-count="silk">11</b><span>Silk qualities</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="features reveal">
+      <div class="feature">
+        <span class="feature__ico"><svg><use href="#i-gem"/></svg></span>
+        <div><h4>Four Collections</h4><p>Silk, crinkle, chiffon &amp; poly</p></div>
+      </div>
+      <div class="feature">
+        <span class="feature__ico"><svg><use href="#i-swatch"/></svg></span>
+        <div><h4>Shades on Request</h4><p>Ask on WhatsApp</p></div>
+      </div>
+      <div class="feature">
+        <span class="feature__ico"><svg><use href="#i-box"/></svg></span>
+        <div><h4>Wholesale &amp; Retail</h4><p>On all our fabrics</p></div>
+      </div>
+      <div class="feature">
+        <span class="feature__ico"><svg><use href="#i-wa"/></svg></span>
+        <div><h4>Rates on WhatsApp</h4><p>Ask for rate on any fabric</p></div>
       </div>
     </div>
   </div>
 </section>
-
 </main>
 
 <!-- =============================== FOOTER =============================== -->
@@ -844,7 +841,7 @@
     <div class="footer__cta reveal">
       <div>
         <h2>Let's talk <em>fabric.</em></h2>
-        <p>Rates, shades or bulk orders — message us on WhatsApp about any of our <span data-count="all">26</span> fabrics.</p>
+        <p>Rates, shades or bulk orders — message us on WhatsApp about any of our fabrics.</p>
       </div>
       <a class="btn btn--white" href="https://wa.me/923230506060" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Chat on WhatsApp</a>
     </div>
@@ -939,7 +936,7 @@
       <p class="qv__price"></p>
       <div class="qv__more"></div>
       <div class="qv__actions">
-        <a class="btn btn--dark qv__wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Enquire on WhatsApp</a>
+        <a class="btn btn--dark qv__wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg> Ask on WhatsApp</a>
       </div>
       <p class="qv__note">Rates, widths and stock are confirmed on enquiry.</p>
     </div>
