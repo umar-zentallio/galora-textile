@@ -278,17 +278,16 @@ body.menu-open .drawer{ opacity:1; visibility:visible; transform:none; }
 .shades em{ font-style:normal; font-size:.68rem; color:var(--muted); margin-left:5px; }
 
 /* ---------- 11. Quick View popup ---------- */
-.qv{ padding:0; border:0; background:transparent; max-width:none; max-height:none; width:100%; height:100%; margin:0; }
+.qv{ padding:0; border:0; background:transparent; max-width:none; max-height:none; width:100%; height:100%; height:100dvh; margin:0; }
 .qv::backdrop{ background:rgba(17,17,17,.5); backdrop-filter:blur(4px); }
 .qv[open]{ display:flex; align-items:flex-end; justify-content:center; }
 .qv__box{
-  position:relative; width:100%; max-height:92vh; overflow-y:auto; background:#fff;
-  border-radius:var(--r-lg) var(--r-lg) 0 0; display:block;
+  position:relative; width:100%; max-height:100vh; max-height:100dvh; overflow-y:auto; background:#fff;
+  border-radius:0; display:grid;   /* phones: full screen, X on the photo stays in view */
   animation:sheetUp .45s var(--ease);
 }
 @keyframes sheetUp{ from{ transform:translateY(40px); opacity:0; } to{ transform:none; opacity:1; } }
-/* phones: the X stays in the top corner while the sheet scrolls (sticky, takes no space) */
-.qv__close{ position:sticky; top:12px; display:block; margin:12px 12px -52px auto; z-index:3; width:40px; height:40px; border-radius:50%; background:rgba(255,255,255,.9); box-shadow:var(--shadow); }
+.qv__close{ position:absolute; top:12px; right:12px; z-index:3; width:40px; height:40px; border-radius:50%; background:rgba(255,255,255,.9); box-shadow:var(--shadow); }
 .qv__close span{ position:absolute; left:12px; top:19px; width:16px; height:1.8px; background:var(--ink); transform:rotate(45deg); }
 .qv__close span + span{ transform:rotate(-45deg); }
 .qv__media{ display:flex; flex-direction:column; min-width:0; }
@@ -398,8 +397,7 @@ body.qv-open{ overflow:hidden; }
   .products{ grid-template-columns:repeat(3,1fr); gap:32px 14px; }
   .product__row:first-child{ flex-direction:row; align-items:flex-start; }
   .qv[open]{ align-items:center; padding:24px; }
-  .qv__box{ max-width:880px; border-radius:var(--r-lg); display:grid; grid-template-columns:1fr 1fr; overflow:hidden; }
-  .qv__close{ position:absolute; top:12px; right:12px; margin:0; }
+  .qv__box{ max-width:880px; max-height:92vh; border-radius:var(--r-lg); grid-template-columns:1fr 1fr; overflow:hidden; }
   .qv__media{ background:var(--soft); }
   .qv__img{ aspect-ratio:auto; flex:1; min-height:340px; }
   .qv__thumbs{ padding:12px; background:#fff; }
