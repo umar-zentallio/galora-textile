@@ -75,6 +75,15 @@ document.addEventListener("DOMContentLoaded", function () {
     b.addEventListener("click", function () { filterProducts(b.dataset.cat); });
   });
 
+  // numbers in the text (hero, about, collections, footer) are counted from the product cards:
+  // data-count="all" | "silk" | "crinkle" | "sheer" | "poly" | "collections"
+  document.querySelectorAll("[data-count]").forEach(function (el) {
+    var c = el.dataset.count;
+    el.textContent = c === "all" ? products.length
+      : c === "collections" ? filterBtns.length - 1
+      : document.querySelectorAll('.product[data-cat="' + c + '"]').length;
+  });
+
   function filterProducts(cat) {
     filterBtns.forEach(function (b) { b.classList.toggle("is-active", b.dataset.cat === cat); });
     products.forEach(function (p) {
@@ -105,6 +114,7 @@ document.addEventListener("DOMContentLoaded", function () {
   function showPhoto(n) {
     if (!gallery.length) return;
     galleryAt = (n + gallery.length) % gallery.length;
+    resetZoom();
     qvImg.src = gallery[galleryAt];
     qvThumbs.querySelectorAll("button").forEach(function (b, i) {
       b.classList.toggle("is-active", i === galleryAt);
@@ -161,6 +171,53 @@ document.addEventListener("DOMContentLoaded", function () {
     if (Math.abs(dx) > 40) showPhoto(galleryAt + (dx < 0 ? 1 : -1));
     qvStartX = null;
   }, { passive: true });
+
+  /* ---------- Quick View zoom (desktop with a mouse only) ----------
+     click = zoom in at that spot / click again = zoom out,
+     scroll wheel = zoom in/out, + − buttons, keys + and -.
+     While zoomed, the photo follows the mouse. */
+  var zoomMQ = window.matchMedia("(min-width:900px) and (hover:hover) and (pointer:fine)");
+  var ZOOM_MAX = 3, ZOOM_CLICK = 2, zoom = 1;
+  var zoomInBtn = qv.querySelector(".qv__zoom-in"), zoomOutBtn = qv.querySelector(".qv__zoom-out");
+
+  function setZoom(z, point) {
+    zoom = Math.min(ZOOM_MAX, Math.max(1, z));
+    if (zoom < 1.05) zoom = 1;
+    if (point) qvImg.style.transformOrigin = point[0] + "% " + point[1] + "%";
+    qvImg.style.transform = zoom === 1 ? "" : "scale(" + zoom + ")";
+    qvFrame.classList.toggle("is-zoomed", zoom > 1);
+    zoomOutBtn.disabled = zoom === 1;
+    zoomInBtn.disabled = zoom >= ZOOM_MAX;
+  }
+  function resetZoom() { setZoom(1); qvImg.style.transformOrigin = ""; }
+  // mouse position inside the photo frame, in %
+  function pointIn(e) {
+    var r = qvFrame.getBoundingClientRect();
+    return [(e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100];
+  }
+  function onZoomUI(e) { return !zoomMQ.matches || e.target.closest(".qv__zoom"); }
+
+  qvFrame.addEventListener("click", function (e) {
+    if (onZoomUI(e)) return;
+    if (zoom > 1) setZoom(1); else setZoom(ZOOM_CLICK, pointIn(e));
+  });
+  qvFrame.addEventListener("mousemove", function (e) {
+    if (zoom > 1 && !onZoomUI(e)) qvImg.style.transformOrigin = pointIn(e).join("% ") + "%";
+  });
+  qvFrame.addEventListener("wheel", function (e) {
+    if (!zoomMQ.matches) return;
+    e.preventDefault();
+    var dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY;   // Firefox scrolls in lines
+    setZoom(zoom * Math.exp(-dy * 0.002), onZoomUI(e) ? null : pointIn(e));
+  }, { passive: false });
+  zoomInBtn.addEventListener("click", function () { setZoom(zoom + 0.5); });
+  zoomOutBtn.addEventListener("click", function () { setZoom(zoom - 0.5); });
+  qv.addEventListener("keydown", function (e) {
+    if (!zoomMQ.matches) return;
+    if (e.key === "+" || e.key === "=") setZoom(zoom + 0.5);
+    if (e.key === "-") setZoom(zoom - 0.5);
+  });
+  qv.addEventListener("close", resetZoom);
 
   /* ---------- Scroll reveal ---------- */
   var revealer = new IntersectionObserver(function (entries) {

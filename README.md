@@ -14,7 +14,7 @@ assets/logo/        SVG logos (dark + -white versions):
                       galora-wordmark.svg, galora-logo-square.svg, galora-mark.svg (G only)
                       favicon.svg / favicon.png / apple-touch-icon.png (G mark)
                       old/ = previous logos (not used, can be deleted)
-assets/hero/        banner & collection images (landscape, at least 1600px wide is best)
+assets/hero/        banner & collection images, WebP (landscape, at least 1600px wide is best)
 assets/products/    product photos (<name>-1/2/3.webp, 1400px wide, WebP q78) + small/ card copies
 ```
 
@@ -30,7 +30,7 @@ All current images, prices and contact details are **placeholders**.
 | Banner slides | `HERO SLIDER` section — change text, swap images in `assets/hero/` |
 | Products | `PRODUCTS` section — copy one `<article class="product">` block per fabric |
 | Coming Soon + countdown | `UPCOMING COLLECTION` section — launch date in `data-date="2027-01-15"` |
-| Stats (20+, 500+) | `BRAND INTRO` section |
+| Stats (26 fabrics, 4 collections, 11 silks) | `BRAND INTRO` section — numbers with `data-count` are counted from the product cards automatically |
 | Heading sizes | `--h-hero`, `--h-section`, `--h-big` at the top of `css/style.css` (and in the media queries) |
 
 ### Product block
