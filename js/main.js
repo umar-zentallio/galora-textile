@@ -94,6 +94,14 @@ document.addEventListener("DOMContentLoaded", function () {
   var qvThumbs = qv.querySelector(".qv__thumbs");
   var gallery = [], galleryAt = 0;
 
+  // thumbnails use the light 800px copies in assets/products/small/
+  function thumbOf(src) { return src.replace(/assets\/products\/(?!small\/)/, "assets/products/small/"); }
+
+  // once the big photo has loaded, fetch the next one so "next" opens instantly
+  qvImg.addEventListener("load", function () {
+    if (gallery.length > 1) new Image().src = gallery[(galleryAt + 1) % gallery.length];
+  });
+
   function showPhoto(n) {
     if (!gallery.length) return;
     galleryAt = (n + gallery.length) % gallery.length;
@@ -110,7 +118,7 @@ document.addEventListener("DOMContentLoaded", function () {
     gallery = product.dataset.images ? product.dataset.images.split(",") : [img.src];
     qvImg.alt = img.alt;
     qvThumbs.innerHTML = gallery.length < 2 ? "" : gallery.map(function (src, i) {
-      return '<button type="button" aria-label="' + name + ' photo ' + (i + 1) + '"><img src="' + src + '" alt=""></button>';
+      return '<button type="button" aria-label="' + name + ' photo ' + (i + 1) + '"><img src="' + thumbOf(src) + '" alt="" loading="lazy"></button>';
     }).join("");
     qvThumbs.querySelectorAll("button").forEach(function (b, i) {
       b.addEventListener("click", function () { showPhoto(i); });

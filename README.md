@@ -15,7 +15,7 @@ assets/logo/        SVG logos (dark + -white versions):
                       favicon.svg / favicon.png / apple-touch-icon.png (G mark)
                       old/ = previous logos (not used, can be deleted)
 assets/hero/        banner & collection images (landscape, at least 1600px wide is best)
-assets/products/    product photos (<name>-1/2/3.webp) + small/ card copies
+assets/products/    product photos (<name>-1/2/3.webp, 1400px wide, WebP q78) + small/ card copies
 ```
 
 ## Replace the placeholder data
