@@ -13,6 +13,7 @@ For each <article class="product"> it:
       a visitor who opens it is sent on to the site with that product open)
   3. sets the product's WhatsApp button to send the product name + link
      https://www.galoratextile.com/p/<name>
+and then rewrites sitemap.xml (tools/sitemap.py).
 
 <name> comes from the first photo in data-images, e.g. aura-silk-1.webp -> aura-silk.
 Needs Pillow:  pip install pillow
@@ -24,6 +25,8 @@ import sys
 from urllib.parse import quote
 
 from PIL import Image
+
+import sitemap
 
 SITE = "https://www.galoratextile.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -136,6 +139,7 @@ def main():
     for slug, kb in done:
         print(f"  {slug:32} preview {kb} KB")
     print(f"{len(done)} products done.")
+    sitemap.main()
     if problems:
         print("Skipped (check data-images / name / WhatsApp link):", *problems, sep="\n  ")
         sys.exit(1)
