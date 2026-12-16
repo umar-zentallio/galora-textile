@@ -160,7 +160,7 @@ body.menu-open .drawer{ opacity:1; visibility:visible; transform:none; }
 }
 
 .slide__content{ position:absolute; left:0; right:0; bottom:112px; z-index:2; padding:0 20px; color:rgba(255,255,255,.86); }
-.slide h1{ color:#fff; font-size:var(--h-hero); margin-bottom:14px; }
+.slide h1,.slide h2{ color:#fff; font-size:var(--h-hero); margin-bottom:14px; }
 .slide__content p{ max-width:400px; font-size:.95rem; margin-bottom:22px; }
 .slide__content > *{ opacity:0; transform:translateY(18px); transition:opacity .8s var(--ease), transform .8s var(--ease); }
 .slide.is-active .slide__content > *{ opacity:1; transform:none; }
