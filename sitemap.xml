@@ -3,81 +3,185 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.galoratextile.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/aura-silk</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/aura-silk-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/aura-silk-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/aura-silk-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/korean-silk</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/korean-silk-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/korean-silk-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/korean-silk-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/auk-silk</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/auk-silk-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/auk-silk-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/auk-silk-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/karandi-silk-bright</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/karandi-silk-bright-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/karandi-silk-bright-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/karandi-silk-bright-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/medium-silk</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/medium-silk-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/medium-silk-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/medium-silk-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/pure-shisha-silk</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-shisha-silk-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-shisha-silk-2.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/super-charmeuse-silk</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/super-charmeuse-silk-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/super-charmeuse-silk-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/super-charmeuse-silk-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/thai-silk-bright</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/thai-silk-bright-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/thai-silk-bright-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/thai-silk-bright-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/tussar-silk</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/tussar-silk-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/tussar-silk-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/tussar-silk-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/raw-silk-bright</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/raw-silk-bright-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/raw-silk-bright-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/raw-silk-bright-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/raw-silk-matt</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/raw-silk-matt-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/raw-silk-matt-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/raw-silk-matt-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/linen-crinkle</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/linen-crinkle-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/linen-crinkle-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/linen-crinkle-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/pure-ld-crinkle</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-ld-crinkle-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-ld-crinkle-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-ld-crinkle-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/pure-ld-grip</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-ld-grip-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-ld-grip-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-ld-grip-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/russian-grip</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/russian-grip-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/russian-grip-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/russian-grip-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/pure-crepe</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-crepe-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-crepe-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/pure-crepe-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/bamberg-crinkle-chiffon</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/bamberg-crinkle-chiffon-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/bamberg-crinkle-chiffon-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/bamberg-crinkle-chiffon-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/malai-georgette-chiffon</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/malai-georgette-chiffon-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/malai-georgette-chiffon-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/malai-georgette-chiffon-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/smoky-georgette-chiffon</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/smoky-georgette-chiffon-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/smoky-georgette-chiffon-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/smoky-georgette-chiffon-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/cotton-net</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/cotton-net-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/cotton-net-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/cotton-net-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/poly-raju-net</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-raju-net-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-raju-net-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-raju-net-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/poly-satin</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-satin-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-satin-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-satin-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/poly-lawn</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-lawn-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-lawn-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-lawn-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/poly-khaddar</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-khaddar-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-khaddar-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-khaddar-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/poly-munar</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-munar-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-munar-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/poly-munar-3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.galoratextile.com/p/viscose-inner</loc>
+    <lastmod>2026-12-16</lastmod>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/viscose-inner-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/viscose-inner-2.webp</image:loc></image:image>
     <image:image><image:loc>https://www.galoratextile.com/assets/products/viscose-inner-3.webp</image:loc></image:image>

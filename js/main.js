@@ -144,6 +144,9 @@ document.addEventListener("DOMContentLoaded", function () {
     qv.querySelector(".qv__price").innerHTML = product.querySelector(".product__price").innerHTML;
     qv.querySelector(".qv__more").innerHTML = product.querySelector(".product__more").innerHTML;
     qv.querySelector(".qv__wa").href = product.querySelector(".product__wa").href;
+    var page = product.querySelector("h3 a");
+    qv.querySelector(".qv__page").hidden = !page;
+    if (page) qv.querySelector(".qv__page").href = page.href;
     qv.showModal();
     qv.querySelector(".qv__box").focus();   // start focus on the box, not the first thumbnail
     document.body.classList.add("qv-open");
@@ -151,6 +154,9 @@ document.addEventListener("DOMContentLoaded", function () {
   products.forEach(function (p) {
     var trigger = function (e) {
       if (e.target.closest(".product__wa")) return;   // WhatsApp button works normally
+      // the name links to the product page: Ctrl/Cmd/Shift-click still opens it in a new tab
+      if (e.target.closest("a") && (e.metaKey || e.ctrlKey || e.shiftKey)) return;
+      e.preventDefault();
       openQuickView(p);
     };
     p.querySelector(".product__img").addEventListener("click", trigger);
@@ -224,8 +230,8 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   qv.addEventListener("close", resetZoom);
 
-  // open a product from a shared link, e.g. galoratextile.com/#aura-silk
-  // (the WhatsApp preview pages in /p/ send visitors here; name = first photo without "-1.webp")
+  // open a product from an older shared link, e.g. galoratextile.com/#aura-silk
+  // (name = first photo without "-1.webp"; products now have their own pages at /p/<name>)
   var shared = decodeURIComponent(location.hash.slice(1));
   if (shared) products.forEach(function (p) {
     var first = (p.dataset.images || "").split(",")[0];

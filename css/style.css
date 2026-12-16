@@ -98,6 +98,8 @@ svg{ width:18px; height:18px; flex:none; }
 .btn--white:hover{ background:var(--soft-2); }
 .btn--glass{ color:#fff; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3); backdrop-filter:blur(10px); }
 .btn--glass:hover{ background:rgba(255,255,255,.26); }
+.btn--line{ color:var(--ink); background:#fff; border:1px solid var(--line); }
+.btn--line:hover{ border-color:var(--ink); }
 
 /* ---------- 5. Header (floating glass bar) ---------- */
 .header{ position:fixed; top:10px; left:0; right:0; z-index:50; padding:0 10px; pointer-events:none; }
@@ -326,7 +328,8 @@ body.menu-open .drawer{ opacity:1; visibility:visible; transform:none; }
 .qv__more dl div{ display:flex; justify-content:space-between; gap:16px; padding:11px 0; border-bottom:1px solid var(--line); font-size:.86rem; }
 .qv__more dt{ color:var(--muted); }
 .qv__more dd{ color:var(--ink); font-weight:500; text-align:right; }
-.qv__actions{ margin-top:22px; }
+.qv__actions{ margin-top:22px; display:grid; gap:10px; }
+.qv__page[hidden]{ display:none; }
 .qv__actions .btn{ width:100%; }
 .qv__note{ margin:12px 0 0; font-size:.75rem; color:var(--muted); text-align:center; }
 body.qv-open{ overflow:hidden; }

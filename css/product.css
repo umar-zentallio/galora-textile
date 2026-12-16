@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Galora Textile — product pages (/p/<name>), on top of style.css
+   Mobile-first, same breakpoints as style.css: 600px · 900px · 1200px.
+   ========================================================================== */
+
+.pp{ padding-top:82px; }   /* room for the fixed header */
+
+/* breadcrumb */
+.crumbs{ display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:6px 0 16px; font-size:.78rem; color:var(--muted); }
+.crumbs a{ transition:color .3s; }
+.crumbs a:hover{ color:var(--ink); }
+.crumbs [aria-current]{ color:var(--ink); }
+
+.pp__grid{ display:grid; gap:24px; }
+
+/* photos */
+.pp__gallery{ min-width:0; }
+.pp__img{ aspect-ratio:3/2; overflow:hidden; border-radius:var(--r-lg); background:var(--soft); }
+.pp__img img{ width:100%; height:100%; object-fit:cover; transition:opacity .25s; }
+.pp__img.is-loading img{ opacity:.35; }
+.pp__thumbs{ display:flex; gap:8px; margin-top:10px; }
+.pp__thumbs button{
+  width:72px; aspect-ratio:1; border-radius:var(--r-sm); overflow:hidden; background:var(--soft);
+  opacity:.55; outline:1.5px solid transparent; outline-offset:2px; transition:opacity .2s, outline-color .2s;
+}
+.pp__thumbs button:hover{ opacity:.85; }
+.pp__thumbs button.is-active{ opacity:1; outline-color:var(--ink); }
+.pp__thumbs img{ width:100%; height:100%; object-fit:cover; }
+
+/* details */
+.pp__info .chip{ margin-bottom:12px; }
+.pp__info h1{ font-size:var(--h-section); margin-bottom:6px; }
+.pp__price{ font-size:1.1rem; font-weight:500; color:var(--ink); margin-bottom:0; }
+.pp__price small{ font-weight:400; color:var(--muted); font-size:.85rem; }
+.pp__desc{ margin:16px 0 20px; font-size:.97rem; }
+.pp__specs{ border-top:1px solid var(--line); }
+.pp__specs div{ display:flex; justify-content:space-between; gap:16px; padding:12px 0; border-bottom:1px solid var(--line); font-size:.9rem; }
+.pp__specs dt{ color:var(--muted); }
+.pp__specs dd{ color:var(--ink); font-weight:500; text-align:right; }
+.pp__actions{ margin-top:24px; }
+.pp__actions .btn{ width:100%; }
+.pp__note{ margin:12px 0 0; font-size:.76rem; color:var(--muted); text-align:center; }
+
+/* more from the collection */
+.pp__more .head{ flex-direction:row; justify-content:space-between; align-items:center; }
+.pp__more .btn--line{ height:42px; padding:0 18px; font-size:.84rem; }
+.pp__more .product{ animation:none; }
+.pp__more .product__info h3{ cursor:inherit; }
+
+@media (min-width:600px){
+  .pp__thumbs button{ width:84px; }
+}
+
+@media (min-width:900px){
+  .pp{ padding-top:98px; }
+  .crumbs{ margin:10px 0 22px; }
+  .pp__grid{ grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:56px; align-items:start; }
+  .pp__info{ position:sticky; top:100px; padding-top:6px; }
+  .pp__info h1{ font-size:var(--h-hero); }
+  .pp__note{ text-align:left; }
+}
